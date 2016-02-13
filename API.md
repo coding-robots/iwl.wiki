@@ -1,0 +1,29 @@
+Send POST request to
+
+`https://iwl.me/api`
+
+with the following values:
+
+* `text` — text to analyze
+* `client_id` — your unique client id (number)
+* `permalink` — client website URL (where your API is coming from)
+
+Server will respond with JSON.
+
+Response example:
+
+```
+{
+ "share_link": "http://iwl.me/s/cfe99843",
+ "writer_link": "http://iwl.me/w/cfe99843",
+ "writer": "Dan Brown",
+ "id": "cfe99843",
+ "badge_link": "http://iwl.me/b/cfe99843"
+}
+```
+
+Error example:
+
+```
+ {"error": "not enough arguments"}
+```
