@@ -6,7 +6,7 @@ with the following values:
 
 * `text` — text to analyze
 * `client_id` — your unique client id (number)
-* `permalink` — client website URL (where your API is coming from)
+* `permalink` — client website/referrer URL
 
 Server will respond with JSON.
 
