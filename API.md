@@ -4,7 +4,7 @@ Send POST request to
 
 with the following values:
 
-* `text` — text to analyze
+* `text` — text to analyze (must have at least 31 characters)
 * `client_id` — your unique client id (number)
 * `permalink` — client website/referrer URL
 
