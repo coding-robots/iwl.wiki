@@ -27,3 +27,7 @@ Error example:
 ```
  {"error": "not enough arguments"}
 ```
+
+### How to get client_id
+
+Please ask on twitter [@iwritelike](https://twitter.com/iwritelike) or by email <iwl@codingrobots.com>.
