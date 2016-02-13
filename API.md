@@ -22,10 +22,14 @@ Response example:
 }
 ```
 
-Error example:
+Error examples:
 
 ```
  {"error": "not enough arguments"}
+```
+
+```
+{"error": "text is too short or doesn't have words"}
 ```
 
 ### How to get client_id
